@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efe Canoğlu — Game Developer</title>
+<meta name="description" content="Efe Canoğlu, game developer: Unity mobile games on Google Play and the App Store, and Unreal Engine 5 games on Steam. Open to remote full-time and contract work.">
+<meta property="og:title" content="Efe Canoğlu — Game Developer">
+<meta property="og:description" content="Unity mobile games and Unreal Engine 5 Steam games. Open to remote work.">
+<meta property="og:image" content="https://spes-studio.github.io/portfolio/img/cb1.jpg">
+<meta name="claude:search" content="A game developer portfolio page covering Unity mobile games and Unreal Engine 5 Steam games. It shows shipped games with store screenshots, studio work experience as a timeline, what was built in each, a skills list and contract services. Bright blue and green poster style with chunky rounded type, like a game studio site or a developer CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,700;0,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1330);--ink:light-dark(#121633,#eef0ff);--soft:light-dark(#4a5075,#b6bce4);--blue:#2f45e0;--deep:#1a2690;--green:#5f8c52;--sun:#ffc93c;--card:light-dark(#f2f4ff,#171d44);--line:light-dark(#dde1fb,#2a3266)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{background:var(--deep);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;padding:8px 2px}
+nav a:hover,nav a:focus-visible{color:var(--sun)}
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800}
+.hero p{font-size:18px;max-width:34em;margin:0 0 20px;color:#e3e7ff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.chips li{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none}
+.btn.p{background:var(--sun);color:#1a1a1a}
+.btn.s{border:2px solid rgba(255,255,255,.6);color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.fan{position:relative;height:clamp(360px,42vw,520px)}
+.fan img{position:absolute;width:42%;border-radius:22px;border:6px solid #0b0f2a;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.fan .a{left:4%;top:8%;transform:rotate(-8deg)}
+.fan .b{left:30%;top:0;z-index:2}
+.fan .c{left:56%;top:10%;transform:rotate(7deg)}
+.facts{background:var(--deep);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.facts strong{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;color:var(--sun);line-height:1.1}
+.facts span{color:#c9cff7;font-size:15px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:0 0 8px;font-weight:800}
+.lede{color:var(--soft);margin:0 0 32px;max-width:40em}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:40px;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0}
+.proj.rev .shots{order:2}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}
+.shots img{flex:0 0 auto;width:min(46%,240px);border-radius:16px;scroll-snap-align:start}
+.shots.wide img{width:100%;border-radius:16px}
+.shots.wide{flex-direction:column}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:var(--green);border-radius:8px;padding:3px 10px;margin-bottom:10px}
+.tag.ue{background:#3d3d46}
+h3{font-size:clamp(24px,2.6vw,32px);margin:0 0 6px;line-height:1.1;font-weight:800}
+.meta{color:var(--soft);margin:0 0 16px;font-size:15px}
+ul.did{margin:0 0 18px;padding-left:20px}
+ul.did li{margin-bottom:6px}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-weight:600;text-decoration:none;font-size:15px}
+.links a:hover,.links a:focus-visible{border-color:var(--blue)}
+.skills{background:var(--bg)}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.job{background:var(--bg);border-radius:16px;padding:24px;border:1px solid var(--line)}
+.when{font-size:14px;font-weight:700;color:var(--blue);margin-bottom:6px}
+:root[data-theme=dark] .when{color:var(--sun)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .when{color:var(--sun)}}
+.game{margin:0 0 12px;font-weight:600}
+.game a{color:var(--blue)}
+@media(max-width:820px){.tl{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.grid h4{margin:0 0 8px;font-size:18px}
+.grid p{margin:0;color:var(--soft)}
+.svc{background:var(--green);color:#fff}
+.svc .grid p{color:#eef6ea}
+.svc .lede{color:#e6f0e1}
+.svc .item{background:rgba(0,0,0,.14);border-radius:16px;padding:20px}
+.contact{background:var(--deep);color:#fff}
+.contact dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 24px;margin:0;font-size:17px}
+.contact dt{color:#aeb6f0}
+.contact dd{margin:0}
+.blank{color:var(--sun)}
+footer{background:var(--deep);color:#8f98d6;font-size:14px;padding:0 max(5vw,16px) 28px}
+@media(max-width:820px){.hero .wrap,.proj{grid-template-columns:minmax(0,1fr)}.proj.rev .shots{order:0}.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:minmax(0,1fr)}.fan{height:clamp(300px,80vw,440px)}nav .wrap a{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Efe Canoğlu</b><a href="#work">Work</a><a href="#studios">Studios</a><a href="#skills">Skills</a><a href="#services">Contract work</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero band"><div class="wrap">
+<div>
+<h1>Game developer who ships whole games</h1>
+<p>Over two years at Istanbul studios building Unreal Engine 5 games for Steam, and now my own Unity mobile games, live on Google Play and the App Store. Gameplay, UI, ads and purchases, backend and the store release, end to end.</p>
+<ul class="chips"><li>Remote</li><li>Full-time or contract</li><li>Istanbul · UTC+3</li><li>English and Turkish</li></ul>
+<div class="btns"><a class="btn p" href="#work">See shipped games</a><a class="btn s" href="#contact">Get in touch</a></div>
+</div>
+<div class="fan" aria-label="Screenshots from Chromablock and Dice Roller 3D">
+<img class="a" src="img/cb2.jpg" alt="Chromablock perfect clear with combo">
+<img class="b" src="img/cb1.jpg" alt="Chromablock board with blocks">
+<img class="c" src="img/d1.jpg" alt="Dice Roller 3D rolling many dice">
+</div>
+</div></header>
+
+<section class="facts band"><div class="wrap">
+<div><strong>7 games</strong><span>released on Steam and mobile</span></div>
+<div><strong>2+ years</strong><span>at 3 game studios</span></div>
+<div><strong>Unity + Unreal</strong><span>C#, C++, Blueprints</span></div>
+<div><strong>3 stores</strong><span>Steam, Google Play, App Store</span></div>
+</div></section>
+
+<main id="work" class="band"><div class="wrap">
+<h2>My own games</h2>
+<p class="lede">Built, published and maintained through my studio, Spes Studio. Haunted Movers is a team project.</p>
+
+<article class="proj">
+<div class="shots"><img src="img/cb1.jpg" alt="Chromablock gameplay"><img src="img/cb3.jpg" alt="Chromablock wardrobe of block skins"></div>
+<div>
+<span class="tag">Unity · Android</span>
+<h3>Chromablock: Color Block Puzzle</h3>
+<p class="meta">Block puzzle, live on Google Play · solo developer · ad-funded</p>
+<ul class="did">
+<li>Three modes: Classic, Combo, and Adventure with generated levels.</li>
+<li>Piece generator that always deals a hand you can place and offers big clears, tuned with simulated runs.</li>
+<li>Own online leaderboard on Unity Gaming Services, with sign-in, Play Games linking and a server-side Cloud Code check against cheated scores.</li>
+<li>Battle pass and wardrobe with block skins drawn in code, plus cloud save and an interactive tutorial.</li>
+<li>Ad mediation through LevelPlay (ironSource, Unity Ads, Google bidding, Liftoff, Chartboost) and Firebase Analytics behind a consent check.</li>
+</ul>
+<div class="links"><a href="https://play.google.com/store/apps/details?id=com.spesstudio.chromablock">Google Play</a></div>
+</div>
+</article>
+
+<article class="proj rev">
+<div class="shots"><img src="img/d1.jpg" alt="Dice Roller 3D with dice from d2 to d100"><img src="img/d2.jpg" alt="Dice Roller 3D custom dice colour editor"></div>
+<div>
+<span class="tag">Unity · Android · iOS</span>
+<h3>Dice Roller 3D: RPG and Tabletop</h3>
+<p class="meta">Physics dice app, live on both stores · solo developer</p>
+<ul class="did">
+<li>Physics dice from d2 to d100, shake to roll, roll history, custom dice colours and photo faces.</li>
+<li>Full redesign, plus a layout that fits every phone and tablet, including notches and safe areas.</li>
+<li>In-app language system for 5 languages, with an editor tool that checks every text for overflow.</li>
+<li>"No ads" in-app purchase, adaptive banners, in-app update prompt, Firebase Analytics.</li>
+<li>iOS port built in the cloud with Unity Build Automation, uploaded through the App Store Connect API.</li>
+</ul>
+<div class="links"><a href="https://play.google.com/store/apps/details?id=com.spesstudio.diceapp">Google Play</a><a href="https://apps.apple.com/app/id6830527029">App Store</a></div>
+</div>
+</article>
+
+<article class="proj">
+<div class="shots wide"><img src="img/liz_12.jpg" alt="Lizard Simulator: chaos by a backyard pool"></div>
+<div>
+<span class="tag ue">Unreal Engine 5 · PC</span>
+<h3>Lizard Simulator</h3>
+<p class="meta">Physics comedy sandbox, Early Access on Steam · main developer, with a designer · 2026 to now</p>
+<ul class="did">
+<li>Wall and ceiling movement with a camera that adapts to the surface.</li>
+<li>Fishing minigame driven by Data Tables, with rarity and scoring; ragdolls and an emote wheel.</li>
+<li>Save and load system on a Game Instance Subsystem, keyed by enums in a TMap.</li>
+<li>Full gamepad UI navigation, key rebinding and force feedback.</li>
+<li>Performance work for release: LODs, a PSO cache, profiling and packaging.</li>
+<li>Localized into 12 languages with fallback fonts for Cyrillic, Japanese, Korean and Chinese.</li>
+<li>Steam achievements, and the trailer in Movie Render Queue.</li>
+</ul>
+<div class="links"><a href="https://store.steampowered.com/app/4607810">Steam</a></div>
+</div>
+</article>
+
+<article class="proj" style="grid-template-columns:minmax(0,1fr)">
+<div>
+<span class="tag">Unity · PC · Multiplayer</span>
+<h3>Haunted Movers</h3>
+<p class="meta">Online co-op game in development · team project</p>
+<ul class="did">
+<li>Netcode for GameObjects: carrying physics objects together, with client-side lag compensation so held items stay on the crosshair.</li>
+<li>Game design documents, sprint tasks, code review and CI with a small team.</li>
+</ul></div>
+</article>
+</div></main>
+
+
+<section id="studios" class="band" style="background:var(--card)"><div class="wrap">
+<h2>Studio experience</h2>
+<p class="lede">Game developer on Unreal Engine games released on Steam, at three Istanbul studios.</p>
+<div class="tl">
+<div class="job"><div class="when">May 2024 to Oct 2025 · 18 months</div><h3>Upgrade Entertainment</h3><p class="meta">Game developer · Unreal Engine 5, Blueprints and C++</p>
+<p class="game"><a href="https://store.steampowered.com/app/2426120/Concubine/">Concubine</a> on Steam</p>
+<ul class="did"><li>All of Decoration Mode, with its inventory and vendor logic.</li><li>All of Free Pose Mode.</li><li>Customization and NPC pose animations.</li><li>AI and combat improvements; camera moves in combat and player movement.</li></ul></div>
+<div class="job"><div class="when">Nov 2023 to Apr 2024</div><h3>Crossbone Studio</h3><p class="meta">Game developer · Unreal Engine · only developer on the project</p>
+<p class="game"><a href="https://store.steampowered.com/app/2711690/Van_Life_Simulator">Van Life Simulator</a> on Steam</p>
+<ul class="did"><li>All car driving mechanics, the fuel and battery system, and swappable engine parts.</li><li>Car interior decoration, inventory and chest system.</li><li>All UI: main menu, pause menu, player HUD and car HUD; save system.</li></ul></div>
+<div class="job"><div class="when">Mar 2023 to Jun 2023</div><h3>2Medya Game Studio</h3><p class="meta">Game developer · Unreal Engine</p>
+<p class="game"><a href="https://store.steampowered.com/app/1554270/The_Cold_White/">The Cold White</a> and <a href="https://store.steampowered.com/app/2181180/Crib/">Crib</a> on Steam</p>
+<ul class="did"><li>The Cold White: environment and map design, keycard system for doors, AI integration and tuning, compass system, new inventory items.</li><li>Crib: the main menu and settings menu.</li></ul></div>
+<div class="job"><div class="when">Asset for sale</div><h3>Side Scroll Camera System</h3><p class="meta">Unreal Engine package for 2.5D side-scrolling games</p>
+<p class="game"><a href="https://www.fab.com/listings/997d51e3-1195-4b37-8f39-23a8c676a503">On Fab</a></p>
+<ul class="did"><li>Spline-based camera movement with zoom and target tracking.</li><li>Smooth switching between cameras, static or player-facing, with an optional movement-axis override.</li></ul></div>
+</div>
+</div></section>
+<section id="skills" class="skills band"><div class="wrap">
+<h2>What I work with</h2>
+<p class="lede">Strongest in Unity and mobile. Comfortable taking a game from prototype to store and keeping it live.</p>
+<div class="grid">
+<div><h4>Unity</h4><p>C#, Unity 6, uGUI and UI Toolkit, physics, ScriptableObjects, Input System, Netcode for GameObjects, editor tools.</p></div>
+<div><h4>Mobile release and money</h4><p>LevelPlay and AdMob mediation, in-app purchases, Firebase, Unity Gaming Services, Play Console, App Store Connect, store pages and compliance forms.</p></div>
+<div><h4>Unreal Engine 5</h4><p>Blueprints and C++, UMG, Enhanced Input, AI, Niagara, localization, Steamworks, packaging and performance.</p></div>
+<div><h4>Art and education</h4><p>Blender, Photoshop and Aseprite. BSc in Digital Game Design, Bahçeşehir University, 2020 to 2025.</p></div>
+<div><h4>Tooling</h4><p>Git, cloud and CI builds, Python and editor scripts, AI-assisted development with Claude Code linked to the editors.</p></div>
+<div><h4>Way of working</h4><p>Small, testable steps, measured before tuned, checked on real devices before release.</p></div>
+</div>
+</div></section>
+
+<section id="services" class="svc band"><div class="wrap">
+<h2>Contract work I can take on now</h2>
+<p class="lede">Short, clearly scoped jobs, invoiced through my registered studio.</p>
+<div class="grid">
+<div class="item"><h4>Ads and purchases</h4><p>Add or fix ad mediation, rewarded and interstitial flows, banners and "no ads" purchases in a Unity mobile game.</p></div>
+<div class="item"><h4>Store release</h4><p>Get a Unity game onto Google Play and the App Store: builds, store page, data safety and privacy forms, review fixes.</p></div>
+<div class="item"><h4>Prototypes and features</h4><p>Gameplay prototypes, UI screens, leaderboards and save systems, or bug and performance fixes in Unity or Unreal.</p></div>
+</div>
+</div></section>
+
+<section id="contact" class="contact band"><div class="wrap">
+<h2>Contact</h2>
+<p class="lede" style="color:#c9cff7">Open to remote full-time roles and contract work.</p>
+<dl>
+<dt>Email</dt><dd>efe.canoglu@hotmail.com</dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/efe-cano%C4%9Flu-61b373203">efe-canoğlu-61b373203</a></dd>
+<dt>itch.io</dt><dd><a href="https://efecanoglu.itch.io">efecanoglu.itch.io</a></dd>
+<dt>ArtStation</dt><dd><a href="https://www.artstation.com/pitoyaga">artstation.com/pitoyaga</a></dd>
+<dt>Languages</dt><dd>Turkish (native), English (B2)</dd>
+<dt>Studio</dt><dd>Spes Studio</dd>
+<dt>Location</dt><dd>Istanbul, Turkey · remote (UTC+3)</dd>
+</dl>
+</div></section>
+<footer><div class="wrap">Screenshots are from my released games.</div></footer>
+</body>
+</html>
