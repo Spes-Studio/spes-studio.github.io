@@ -8,6 +8,7 @@ google.com, pub-2305184231526848, DIRECT, f08c47fec0942fa0
 
 # --- Liftoff Monetize (Vungle) ---
 vungle.com, 6afdbe3a915797d858e02d38, DIRECT, c107d686becd2d3d
+liftoff.ai, 6afdbe3a915797d858e02d38, DIRECT, c107d686becd2d3d
 
 # --- Unity LevelPlay / ironSource yetkili satıcıları ---
 unity.com, 8603391, DIRECT, 96cabb5fbdde37a7
