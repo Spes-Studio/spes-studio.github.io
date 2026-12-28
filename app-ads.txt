@@ -1454,3 +1454,5 @@ uis.mobfox.com, 82593, RESELLER, 5529a3d1f59865be
 lijit.com, 503707, RESELLER, fafdf38b16bf6b2b
 hindsightsolutions.net, 323-b5738, RESELLER, 20e30b2ae1f670f2
 rixengine.com, 36069, RESELLER
+genieesspv.jp, s29, RESELLER
+triplelift.com, 14860, RESELLER, 6c33edb13117fd86
